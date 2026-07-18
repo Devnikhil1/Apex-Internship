@@ -1,0 +1,104 @@
+# ApexInternship
+
+A small PHP web application built for XAMPP that includes user registration/login and a blog post dashboard.
+
+## Overview
+This project includes:
+- `register.php` — user registration page
+- `index.php` — login page
+- `blog.php` — blog dashboard for creating, editing, and deleting posts
+- `process.php` — handles form submissions and database actions
+- `style.css`, `register.css` — styling for pages
+
+## Features
+- User registration and login flow
+- MySQL-backed storage for users and blog posts
+- Auto-creates the database and required tables if missing
+- Blog post form with title, category, author, image URL, and content
+- Blog card list with edit and delete actions
+- Text-only blog cards are supported when images are removed
+
+## Pages
+- **Registration:** `http://localhost/ApexInternship/register.php`
+- **Login:** `http://localhost/ApexInternship/index.php`
+- **Blog dashboard:** `http://localhost/ApexInternship/blog.php`
+
+## Blog post behavior
+- The blog form accepts an `Image URL` value.
+- The app saves the exact image link you provide and displays it in the blog card.
+- If you remove the image field or leave it blank, the card will show only text.
+- The card content includes:
+  - Category label
+  - Title
+  - Content excerpt
+  - Author and creation timestamp
+  - Edit/Delete controls
+
+## Requirements
+- XAMPP with Apache and MySQL running
+- PHP installed and enabled
+
+## Setup
+1. Copy the `ApexInternship` project folder into your XAMPP `htdocs` directory.
+2. Start Apache and MySQL from the XAMPP Control Panel.
+3. Open the project pages in your browser:
+   - `http://localhost/ApexInternship/register.php`
+   - `http://localhost/ApexInternship/index.php`
+   - `http://localhost/ApexInternship/blog.php`
+4. Use the registration page to create a user, then log in from `index.php`.
+
+## Database
+The application uses MySQL with the following default connection settings:
+- Database name: `apexinternship`
+- Default MySQL user: `root`
+- Default MySQL password: empty
+
+The blog system stores posts in the `post` table.
+
+## Troubleshooting
+- If pages do not load, ensure Apache and MySQL are running in XAMPP.
+- If the database connection fails, verify your MySQL username/password in `blog.php` and `process.php`.
+- Use only direct image links in `Image URL`; if you want a no-image card, leave the field blank.
+
+## Notes
+- This app is meant for learning and development on a local machine.
+- Do not use the default database credentials in production.
+
+## App Flowchart
+Below is a simple flowchart describing the main application flow.
+
+```text
+Start
+  |
+  v
+Open registration or login page
+  |
+  +-- if new user --> register.php --> save user --> redirect to login
+  |
+  +-- if existing user --> index.php --> login check
+  |                         |
+  |                         +-- success --> blog.php
+  |                         |
+  |                         +-- failure --> show error
+  |
+  v
+blog.php dashboard
+  |
+  +-- Create post --> save to post table
+  |
+  +-- Edit post --> update post table
+  |
+  +-- Delete post --> remove post from table
+  |
+  v
+Display blog cards (text-only or with image URL)
+  |
+  v
+End
+```
+
+## Quick flow summary
+1. User registers on `register.php` or logs in on `index.php`.
+2. After login, the user lands on `blog.php`.
+3. The user can create, edit, or delete blog posts.
+4. Posts are stored in the `post` table and shown as cards on the dashboard.
