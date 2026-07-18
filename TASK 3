@@ -1,0 +1,48 @@
+# Blog Page README
+
+## Overview
+The blog page is the main dashboard for managing posts in the ApexInternship project. It allows users to create, edit, delete, search, and browse blog posts in a modern and responsive interface.
+
+## Features
+- Create new blog posts
+- Edit existing posts
+- Delete posts securely
+- Search posts by title, category, author, or content
+- Pagination for large numbers of posts
+- Dark mode toggle
+- Modern top navigation bar
+- Responsive layout for desktop and mobile
+
+## Main Sections
+- Create/Edit form on the left side
+- Blog post list on the right side
+- Search bar and pagination controls near the top of the post list
+- Theme toggle button in the navbar
+
+## How It Works
+1. Open the blog page at `http://localhost/ApexInternship/blog.php`.
+2. Use the form to create a new post.
+3. Edit or delete posts from the card actions.
+4. Search for posts using the search box.
+5. Navigate through multiple pages using the pagination links.
+6. Toggle dark mode from the navbar.
+
+## Form Fields
+- Title
+- Category
+- Author
+- Content
+
+## Post Card Details
+Each post card displays:
+- Category tag
+- Title
+- Content preview
+- Author name
+- Creation date
+- Edit and delete buttons
+
+## Notes
+- The page uses PHP and MySQL to store and retrieve posts.
+- The blog dashboard is designed for local XAMPP development.
+- If no posts exist, an empty-state message is shown.
