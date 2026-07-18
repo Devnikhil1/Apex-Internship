@@ -31,3 +31,5 @@ The application uses the following MySQL database:
 - Default MySQL credentials are set to:
   - Username: root
   - Password: empty
+
+![Dashboard Preview]-(https://github.com/Devnikhil1/Apex-Internship/blob/main/BLOG%20PAGE.png)
