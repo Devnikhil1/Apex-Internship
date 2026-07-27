@@ -32,4 +32,4 @@ The application uses the following MySQL database:
   - Username: root
   - Password: empty
 
-![Dashboard Preview]-(https://github.com/Devnikhil1/Apex-Internship/blob/main/BLOG%20PAGE.png)
+![Preview]-(https://github.com/Devnikhil1/Apex-Internship/blob/main/BLOG%20PAGE.png)
