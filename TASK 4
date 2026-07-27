@@ -1,0 +1,27 @@
+Security Enhancements
+
+Secure the application against common web vulnerabilities.
+Implement form validation and user roles.
+Use PDO or MySQLi to implement prepared statements for all database queries to prevent SQL
+injection attacks.
+Prepared Statements :
+Objective :
+Add server-side validation for all forms to ensure data integrity.
+Implement client-side validation for an enhanced user experience.
+Form Validation :
+Extend the user table to include roles (e.g., admin, editor).
+Implement role-based access control for different parts of the application.
+User Roles and Permissions :
+A more secure application with prepared statements, form validation, and user roles.
+Documentation on the security measures implemented.
+
+Project workflow
+1. Start Apache and MySQL in XAMPP.
+2. Open the app in your browser:
+   - User registration: http://localhost/ApexInternship/register.php
+   - User login: http://localhost/ApexInternship/index.php
+   - Blog dashboard: http://localhost/ApexInternship/blog.php
+   - Admin login: http://localhost/ApexInternship/admin_login.php
+3. Create a user account from the registration page.
+4. Sign in with that user account to access the blog dashboard.
+5. Sign in to the admin panel with the default administrator account to manage hosts, tasks, and posts.
